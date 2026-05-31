@@ -1,0 +1,39 @@
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+**/agentic-env/
+agentic-env/
+
+# Node
+node_modules/
+
+# OS / IDE
+.DS_Store
+.cursor/
+
+# Local / build artifacts
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local vector DB / generated stores
+chroma_store/
+**/chroma_store/
+*.sqlite3
+
+# Clone target repos locally (see codebase-rag-agent/.env.example)
+codebase-rag-agent/services/

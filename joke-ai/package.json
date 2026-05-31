@@ -1,0 +1,15 @@
+{
+    "name": "node-agent",
+    "version": "1.0.0",
+    "main": "agent.js",
+    "type": "module",
+    "scripts": {
+      "start": "node agent.js"
+    },
+    "dependencies": {
+      "axios": "^1.6.2",
+      "dotenv": "^16.3.1",
+      "openai": "^4.20.0"
+    }
+  }
+  
