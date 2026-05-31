@@ -15,7 +15,7 @@ Applied AI engineering portfolio monorepo: local LLM RAG, multi-agent ADK workfl
 Clone once, then set up each project you want to run:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codebase-rag-agent.git
+git clone https://github.com/salman-mustafa1230/codebase-rag-agent.git
 cd codebase-rag-agent
 ```
 
@@ -69,6 +69,5 @@ See [`joke-ai/README.md`](joke-ai/README.md) for details.
 
 ## Related portfolio project
 
-- [cv-maker](https://github.com/YOUR_USERNAME/cv-maker) — Streamlit + Ollama ATS resume optimizer
+- [cv-maker](https://github.com/salman-mustafa1230/cv-maker) — Streamlit + Ollama ATS resume optimizer
 
-Replace `YOUR_USERNAME` with your GitHub handle when publishing.
