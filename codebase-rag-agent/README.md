@@ -86,3 +86,12 @@ The LLM only sees retrieved snippets, not the full repository.
 - Python 3.10+
 - Ollama with `mistral` model
 - Java or JavaScript source code in `services/`
+
+## Other projects in this repo
+
+| Project | Description |
+|---------|-------------|
+| [`../youtube_shorts/`](../youtube_shorts/) | Multi-agent YouTube Short script writer (Google ADK + Gemini) |
+| [`../joke-ai/`](../joke-ai/) | Minimal Ollama intent-routing agent (Node.js) |
+
+See the [monorepo README](../README.md) for clone instructions and security notes.
